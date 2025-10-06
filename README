@@ -1,0 +1,15 @@
+#Simple fully connected network implementation
+#with basic python libraries for learning purposes
+#
+#Beatrice Roget and Jay Sitaraman
+
+See bjNN.py for the neural network class
+
+
+Run as 
+python train.py Cl1.dat 
+or
+python train.py Cd1.dat
+
+to fit Cl and Cd curves with angle of attack
+
